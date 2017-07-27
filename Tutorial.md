@@ -18,3 +18,15 @@ As you may remember from [Getting Started](https://github.com/5c077/ExpressionDB
 Before proceeding, be sure to set your R session's 'working directory' to the folder containing all of the ExpressionDB files (Ctrl+Shift+H).
 
 Open the "global.r" file in RStudio. Notice our sample_data file is spelled out between quotes on line 24 (pictured below). This is where you should write the name of your own data file once you have created it.
+
+## Step 3: ui.r
+Last (but not least), we're going to personalise the user interface. This is the main menu your users will see and interact with.
+
+Open the ui.r file in RStudio. Between the quotes on lines 75 & 224, type the name that you want to give your database, exactly as you would spell it.
+
+## Step 4: Deploying Your App
+If you have not already done so, you can create an account with [ShinyApps.io](https://www.shinyapps.io/). This will allow you to host your new database live, deploying it directly from your RStudio session.
+
+That's it! If you followed every step, your new app should look something like [this](https://5c077.shinyapps.io/DemoDB/).
+
+Please, feel free to [contact us](https://github.com/5c077/ExpressionDB/issues). Let us know how we could make this resource even better.

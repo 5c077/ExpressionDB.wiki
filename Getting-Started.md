@@ -4,6 +4,7 @@ If you are not already familiar with R, the latest version can be downloaded for
 The ShinyApps package is based in the [RStudio IDE](https://www.rstudio.com/). After downloading and installing RStudio, open it and paste the following code into the command line:
 
 `install.packages("dplyr")`
+
 `install.packages("tidyr")`
 `install.packages("shiny")`
 `install.packages("shinydashboard")`

@@ -13,3 +13,8 @@ TIP: Every time you convert a namespace (say LocusLink ---> RefSeq) you risk los
 fter a brief look at this dataframe you may realise it is bereft of gene ontology (GO) terms. There are many ways to remedy this, however, namespace ID to GO association tables are most commonly used due to their straightforward approach. We have already gathered the tables for human, mouse, rat, and fruitfly genes that may be found [here](https://github.com/5c077/ExpressionDB/tree/master/GTEx_example/go_tables), however, many more options exist and can be downloaded from the [name space's respective website](http://www.ensembl.org/biomart/martview/8a9a3c5f899e7123d9563e7db26af7f0).
 
 As you may remember from [Getting Started](https://github.com/5c077/ExpressionDB/wiki/Getting-Started), we had you install RStudio and a bundle of different packages for it. Well, it's no coincidence that we are going to put these tools to good use in order to append these GO terms to our data frame. 
+
+## Step 2: global.r
+Before proceeding, be sure to set your R session's 'working directory' to the folder containing all of the ExpressionDB files (Ctrl+Shift+H).
+
+Open the "global.r" file in RStudio. Notice our sample_data file is spelled out between quotes on line 24 (pictured below). This is where you should write the name of your own data file once you have created it.

@@ -12,8 +12,6 @@ The first vector is the "transcript" column. Just as the name implies, this will
 ## Step 2: global.r
 Before proceeding, be sure to set your R session's 'working directory' to the folder containing all of the ExpressionDB files (Ctrl+Shift+H).
 
-Open the "global.r" file in RStudio. Notice our sample_data file is spelled out between quotes on line 24 (pictured below). This is where you should write the name of your own data file once you have created it.
-
 ## Step 3: ui.r
 Last (but not least), we're going to personalise the user interface. This is the main menu your users will see and interact with.
 

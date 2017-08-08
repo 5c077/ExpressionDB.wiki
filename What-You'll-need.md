@@ -5,4 +5,7 @@ ExpressionDB was built using ShinyApps, an extension of RStudio. RStudio can be 
 ## Download
 Download the [ExpressionDB package](https://github.com/5c077/ExpressionDB).
 
-See our Tutorial page to learn how to use this code to build your very own RNA-seq expression database.
+
+
+
+# See our Tutorial page to learn how to use this code to build your very own RNA-seq expression database.

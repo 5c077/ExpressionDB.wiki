@@ -43,7 +43,7 @@ sample_names = c('tissueA', 'tissueB')
 # ********************** end of stuff you need to change **********************
 ```
 
-## Sample 2: The Pavlovian Subset
+## Sample 2: Stomach & Salivary Glands (The Pavlovian Subset)
 ```
 # [1] User-specified options -----------------------------------------------
 # ********************** CHANGE THESE LINES **********************

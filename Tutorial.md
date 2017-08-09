@@ -2,11 +2,11 @@
 Test out Expression DB by customizing the app with different data sources.  
 Here are some example datasets to try.
 
-* For all of these examples, open ```global.R`` and change lines 26-50 to contain the following code.
+* For all of these examples, open ```global.R``` and change lines 26-50 to contain the following code.
 * Navigate to the directory containing the ExpressionDB files, and set the working directory to this location (```setwd('mydir')```)
 * Launch the app by typing ```shiny::runApp()``` at the command line, or by clicking the **Run App** button in Rstudio at the top right of the global.R file.
-* The first time the code will run, it will import all the data, calculate average expression across replicates, calculate ANOVAs, and merge to gene ontology terms. This data will be saved in R .rds files, so you only have to load the cleaned data next time.
-* However... that means if you want to change the input files, you need to delete ```expr_db.rds``` and ```go_terms.rds``` from the ```data``` folder.
+* The first time the code will run, it will import all the data, calculate average expression across replicates, calculate ANOVAs, and merge to gene ontology terms. This data will be saved in R .rds files, so you only have to load the newly formatted data next time.
+* However... this means if you want to change the input files, you need to delete ```expr_db.rds``` and ```go_terms.rds``` from the ```data``` folder.
 
 
 ## Sample 1: Subset of GETx data

@@ -111,5 +111,3 @@ sample_vars = c('AOR', 'ATR', 'LV', 'RV')
 sample_names = c('total aorta', 'atria', 'left ventricle', 'right ventricle')
 # ********************** end of stuff you need to change **********************
 ```
-
-## Sample 4: Mouse microarray data

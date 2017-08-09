@@ -43,7 +43,7 @@ sample_names = c('tissueA', 'tissueB')
 # ********************** end of stuff you need to change **********************
 ```
 
-## Sample 2: Larger subset of GETx data
+## Sample 2: The Pavlovian Subset
 ```
 # [1] User-specified options -----------------------------------------------
 # ********************** CHANGE THESE LINES **********************
@@ -70,10 +70,10 @@ ont_var = 'GO'
 # Create lookup table for all the tissues in your samples
 # List of tissues; add tissue names here. Example shown to match with sample_data.csv
 # variable names of samples within your dataset
-sample_vars = c('tissueA', 'tissueB')
+sample_vars = c('STOMACH', 'SALIVARY_GLAND')
 
 # names you want displayed in the app. These must match the order of sample_vars.
-sample_names = c('tissueA', 'tissueB')
+sample_names = c('Stomach', 'Salivary Gland')
 # ********************** end of stuff you need to change **********************
 ```
 

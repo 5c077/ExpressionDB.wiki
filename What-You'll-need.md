@@ -8,4 +8,4 @@ Download the [ExpressionDB package](https://github.com/5c077/ExpressionDB).
 
 
 
-#### See our Tutorial page to learn how to use this code to build your very own RNA-seq expression database.
+#### See our [User's Guide](https://github.com/5c077/ExpressionDB/wiki/User's-Guide) to learn how to use this code to build your very own RNA-seq expression database.

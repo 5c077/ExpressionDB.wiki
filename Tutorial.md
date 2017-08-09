@@ -50,7 +50,7 @@ sample_names = c('tissueA', 'tissueB')
 # specify the path to your custom .csv data frame. 'sample_data.csv' 
 # is an example data frame with sample data and all of the required fields.
 data_file = 'data/sample_data2_getx.csv'
-go_file = 'annot_expdb_human2017-08.csv'
+go_file = 'annot_expdb_humanV3.csv'
 data_dir = 'data/' # location where the data are stored
 
 # column name w/i `data_file` to ID unique observations (typically a gene name/id, or transcript name/id)
@@ -85,7 +85,7 @@ Mouse expression of muscle tissues from [MuscleDB](www.muscledb.org)
 # specify the path to your custom .csv data frame. 'sample_data.csv' 
 # is an example data frame with sample data and all of the required fields.
 data_file = 'sample_data3_muscledb.csv'
-go_file = 'annot_expdb_mouse2017-08.csv'
+go_file = 'annot_expdb_mouseV3.csv'
 data_dir = 'data/' # location where the data are stored
 
 # column name w/i `data_file` to ID unique observations (typically a gene name/id, or transcript name/id)

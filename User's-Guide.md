@@ -1,6 +1,6 @@
 # Using ExpressionDB
-Test out Expression DB by customizing the app with different data sources.  
-Here are some example datasets to try.
+We belive the best way to learn about ExpressionDB is by customizing the app with different curated data sources.  
+Here are some example datasets for you to try.
 
 * For all of these examples, open ```global.R``` and change lines 26-50 to contain the following code.
 * Navigate to the directory containing the ExpressionDB files, and set the working directory to this location (```setwd('mydir')```)
@@ -78,7 +78,9 @@ sample_names = c('Stomach', 'Salivary Gland')
 ```
 
 ## Sample 3: MuscleDB data
-Mouse expression of muscle tissues from [MuscleDB](www.muscledb.org)
+Mouse expression of muscle tissues from [MuscleDB](www.muscledb.org).
+These data are expressed at the transcript level, so will make data_unique_id = 'transcript'. However, we will still need a 'gene' column containing the corresponding gene that each transcript encodes, because our annotations are still at the gene level. Notice also that these data are from mouse samples, so we will be trading out our ``annot_expdb_humanV3.csv`` file for the ``annot_expdb_mouseV3.csv`` file. 
+Here is what the ```global.r``` file should look like for this data set:
 
 ```
 # ********************** CHANGE THESE LINES **********************

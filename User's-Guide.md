@@ -3,7 +3,9 @@
 In most cases, very little is required to make a data file compatable with ExpressionDB. The data frame needs a ``gene`` column (white) of official HGNC gene symbols. The rest of the columns should be the quantified expression values for each sample (orange). If your data has replicates for each sample type, you should distinguish the replicates with numbers at the end of their names, as shown in the orange columns above. 
 Once you've finished formatting your data, save it as a .csv file to the "data" folder that was included with the [ExpressionDB download](https://github.com/5c077/ExpressionDB). ![](https://user-images.githubusercontent.com/20480999/29191205-95644ef0-7de2-11e7-85d9-6d1bb5bc2e39.png)
 
-Now, lets open RStudio! Once you've opened RStudio, press ``CTRL+SHIFT+H`` and navigate to the ExpressionDB-Master folder to set it as your working directory. 
+Now, lets open RStudio! 
+![](https://user-images.githubusercontent.com/20480999/29191904-e8df6e00-7de4-11e7-9212-b8c6507e86a9.png)
+Once you've opened RStudio, press ``CTRL+SHIFT+H`` and navigate to the ExpressionDB-Master folder to set it as your working directory. 
 ![](https://user-images.githubusercontent.com/20480999/29191562-c9316410-7de3-11e7-8f92-cae81f82e604.png)
 Next, press ``CTRL+O`` to open the ``global.R`` file included with the ExpressionDB download.
 ![](https://user-images.githubusercontent.com/20480999/29191763-5e715832-7de4-11e7-8e74-aa7fd78977e4.png)

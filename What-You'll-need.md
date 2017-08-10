@@ -1,6 +1,6 @@
 ## Installing R & RStudio
 If you are not already familiar with R, the latest version can be downloaded and installed from the [ Comprehensive R Archive Network (CRAN)](https://cran.r-project.org/).
-ExpressionDB was built using ShinyApps, an extension of RStudio. RStudio can be downloaded [here](https://www.rstudio.com/products/rstudio/). ![](https://user-images.githubusercontent.com/20480999/29188725-addc4a18-7dd9-11e7-8e81-08ef27f3845d.png)
+ExpressionDB was built using ShinyApps, an extension of RStudio. A free, open-source copy of RStudio can be downloaded [here](https://www.rstudio.com/products/rstudio/). ![](https://user-images.githubusercontent.com/20480999/29188725-addc4a18-7dd9-11e7-8e81-08ef27f3845d.png)
 ![](https://user-images.githubusercontent.com/20480999/29188880-37ed15ca-7dda-11e7-8c39-feb569165d85.png)
 
 ## Download

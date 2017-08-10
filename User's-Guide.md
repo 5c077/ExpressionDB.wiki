@@ -22,6 +22,8 @@ Next, change line #50 to contain the Names of your sample groups, just as you'd 
 Now, you're ready to launch your very own ExpressionDB! Click the green arrow pointing to "Run App" in the top right corner of the text editor window:
 ![](https://user-images.githubusercontent.com/20480999/29193678-f17fa866-7deb-11e7-93d0-1f7fdc203425.png)
 It may take a few moments to launch the app if this is your first time doing so. The good news is that ExpressionDB saves these data in a lightweight .rds file format for quick access during every instance thereafter. 
+# Deploying Your Fancy New App
+Because ExpressionDB is a ShinyApp, sharing it is simple. Start by making an account with [shinyapps.io](https://www.shinyapps.io/admin/#/signup?redirect=%2Fprofile).
 
 
 

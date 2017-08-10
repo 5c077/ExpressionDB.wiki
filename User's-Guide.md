@@ -1,6 +1,6 @@
 #Formatting Input Data
 ![](https://user-images.githubusercontent.com/20480999/29190254-04952b0e-7ddf-11e7-8cff-1fcfe99337ee.png)
-In most cases, users 
+In most cases, very little is required to make a data file compatable with ExpressionDB, if anything.  
 # Using ExpressionDB
 We believe the best way to learn about ExpressionDB is by customizing the app with different curated data sources.  
 Here are some example datasets for you to try.

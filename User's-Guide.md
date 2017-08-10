@@ -1,5 +1,5 @@
 # Using ExpressionDB
-We belive the best way to learn about ExpressionDB is by customizing the app with different curated data sources.  
+We believe the best way to learn about ExpressionDB is by customizing the app with different curated data sources.  
 Here are some example datasets for you to try.
 
 * For all of these examples, open ```global.R``` and change lines 26-50 to contain the following code.

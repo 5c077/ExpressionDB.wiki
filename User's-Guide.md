@@ -9,6 +9,7 @@ Once you've opened RStudio, press ``CTRL+SHIFT+H`` and navigate to the Expressio
 ![](https://user-images.githubusercontent.com/20480999/29191562-c9316410-7de3-11e7-8f92-cae81f82e604.png)
 Next, press ``CTRL+O`` to open the ``global.R`` file included with the ExpressionDB download.
 ![](https://user-images.githubusercontent.com/20480999/29191763-5e715832-7de4-11e7-8e74-aa7fd78977e4.png)
+![](https://user-images.githubusercontent.com/20480999/29192038-72af5302-7de5-11e7-96c5-3024105ad0e7.png)
 # Using ExpressionDB
 We believe the best way to learn about ExpressionDB is by customizing the app with different curated data sources.  
 Here are some example datasets for you to try.

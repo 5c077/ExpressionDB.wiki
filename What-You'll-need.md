@@ -4,7 +4,7 @@ ExpressionDB was built using ShinyApps, an extension of RStudio. A free, open-so
 ![](https://user-images.githubusercontent.com/20480999/29189006-9c95c7c4-7dda-11e7-8cea-210f56eb4ff2.png)
 
 ## Download
-Download the [ExpressionDB package](https://github.com/5c077/ExpressionDB).
+Download the [ExpressionDB package](https://github.com/5c077/ExpressionDB).![](https://user-images.githubusercontent.com/20480999/29189347-be97a210-7ddb-11e7-8202-7b234a9a5363.png)
 
 
 

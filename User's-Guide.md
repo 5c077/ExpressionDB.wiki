@@ -79,7 +79,7 @@ sample_names = c('Stomach', 'Salivary Gland')
 
 ## Sample 3: MuscleDB data
 Mouse expression of muscle tissues from [MuscleDB](www.muscledb.org).
-These data are expressed at the transcript level, so will make data_unique_id = 'transcript'. However, we will still need a 'gene' column containing the corresponding gene that each transcript encodes, because our annotations are still at the gene level. Notice also that these data are from mouse samples, so we will be trading out our ``annot_expdb_humanV3.csv`` file for the ``annot_expdb_mouseV3.csv`` file. 
+These data are expressed at the transcript level, so will make ``data_unique_id = 'transcript'``. However, we will still need a 'gene' column containing the corresponding gene that each transcript encodes, because our annotations are still at the gene level. Notice also that these data are from mouse samples, so we will be trading out our ``annot_expdb_humanV3.csv`` file for the ``annot_expdb_mouseV3.csv`` file. 
 Here is what the ```global.r``` file should look like for this data set:
 
 ```

@@ -17,7 +17,7 @@ Next, make sure you are using the correct annotation file (line #27). We have pr
 ![](https://user-images.githubusercontent.com/20480999/29192823-803d1e0c-7de8-11e7-96d5-959302122b07.png) 
 Next, write-in the names of your quantification columns on line #47 just as they appear in your data frame (sans the numbers):
 ![](https://user-images.githubusercontent.com/20480999/29193250-0462dbd0-7dea-11e7-96f5-57f5a06778fc.png)
-Next, change line #50 to contain the Names of your sample groups just as you want them to appear in the app:
+Next, change line #50 to contain the Names of your sample groups, just as you'd like them to appear in the app:
 ![](https://user-images.githubusercontent.com/20480999/29193337-71327f9a-7dea-11e7-9194-58917cee2cc3.png)
 
 

@@ -20,7 +20,7 @@ Next, write-in the names of your quantification columns on line #47 just as they
 Next, change line #50 to contain the Names of your sample groups, just as you'd like them to appear in the app:
 ![](https://user-images.githubusercontent.com/20480999/29193337-71327f9a-7dea-11e7-9194-58917cee2cc3.png)
 Now, you're ready to launch your very own ExpressionDB! Click the green arrow pointing to "Run App" in the top right corner of the text editor window:
-1[](https://user-images.githubusercontent.com/20480999/29193678-f17fa866-7deb-11e7-93d0-1f7fdc203425.png)
+![](https://user-images.githubusercontent.com/20480999/29193678-f17fa866-7deb-11e7-93d0-1f7fdc203425.png)
 
 
 

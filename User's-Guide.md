@@ -1,4 +1,4 @@
-#Formatting Input Data
+# Formatting Input Data
 ![](https://user-images.githubusercontent.com/20480999/29190254-04952b0e-7ddf-11e7-8cff-1fcfe99337ee.png)
 In most cases, very little is required to make a data file compatable with ExpressionDB, if anything.  
 # Using ExpressionDB

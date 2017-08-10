@@ -1,7 +1,7 @@
 # Formatting Input Data
 ![](https://user-images.githubusercontent.com/20480999/29190254-04952b0e-7ddf-11e7-8cff-1fcfe99337ee.png)
 In most cases, very little is required to make a data file compatable with ExpressionDB. The data frame needs a ``gene`` column (white) of official HGNC gene symbols. The rest of the columns should be the quantified expression values for each sample (orange). If your data has replicates for each sample type, you should distinguish the replicates with numbers at the end of their names, as shown in the orange columns above. 
-Once you've finished formatting your data, save it as a .csv file to the data "data" folder that was included with the [ExpressionDB download](https://github.com/5c077/ExpressionDB).
+Once you've finished formatting your data, save it as a .csv file to the "data" folder that was included with the [ExpressionDB download](https://github.com/5c077/ExpressionDB). ![](https://user-images.githubusercontent.com/20480999/29191205-95644ef0-7de2-11e7-85d9-6d1bb5bc2e39.png)
 # Using ExpressionDB
 We believe the best way to learn about ExpressionDB is by customizing the app with different curated data sources.  
 Here are some example datasets for you to try.

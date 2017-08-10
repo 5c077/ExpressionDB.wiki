@@ -13,8 +13,11 @@ Next, press ``CTRL+O`` to open the ``global.R`` file included with the Expressio
 Now, we only have to edit a few lines of code before we fire this thing off!
 Put the name of your data file between the single quotes on line #26:
 ![](https://user-images.githubusercontent.com/20480999/29192437-0a713f6a-7de7-11e7-8742-c2b497ee3739.png)
-Next, make sure you are using the correct annotation file. We have prepared annotation files for Human, Mouse, Rat, and Fruit Fly models. Annot files for more organisms may be added per user request.
+Next, make sure you are using the correct annotation file (line #27). We have prepared annotation files for Human, Mouse, Rat, and Fruit Fly models. Annot files for more organisms may be added per user request.
 ![](https://user-images.githubusercontent.com/20480999/29192823-803d1e0c-7de8-11e7-96d5-959302122b07.png) 
+
+
+
 # Using ExpressionDB
 We believe the best way to learn about ExpressionDB is by customizing the app with different curated data sources.  
 Here are some example datasets for you to try.

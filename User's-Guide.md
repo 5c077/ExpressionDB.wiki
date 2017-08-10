@@ -15,6 +15,11 @@ Put the name of your data file between the single quotes on line #26:
 ![](https://user-images.githubusercontent.com/20480999/29192437-0a713f6a-7de7-11e7-8742-c2b497ee3739.png)
 Next, make sure you are using the correct annotation file (line #27). We have prepared annotation files for Human, Mouse, Rat, and Fruit Fly models. Annot files for more organisms may be added per user request.
 ![](https://user-images.githubusercontent.com/20480999/29192823-803d1e0c-7de8-11e7-96d5-959302122b07.png) 
+Next, write-in the names of your quantification columns on line #47 just as they appear in your data frame (sans the numbers):
+![](https://user-images.githubusercontent.com/20480999/29193250-0462dbd0-7dea-11e7-96f5-57f5a06778fc.png)
+Next, change line #50 to contain the Names of your sample groups just as you want them to appear in the app:
+![](https://user-images.githubusercontent.com/20480999/29193337-71327f9a-7dea-11e7-9194-58917cee2cc3.png)
+
 
 
 

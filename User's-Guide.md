@@ -10,7 +10,7 @@ Once you've opened RStudio, press ``CTRL+SHIFT+H`` and navigate to the Expressio
 Next, press ``CTRL+O`` to open the ``global.R`` file included with the ExpressionDB download.
 ![](https://user-images.githubusercontent.com/20480999/29191763-5e715832-7de4-11e7-8e74-aa7fd78977e4.png)
 ![](https://user-images.githubusercontent.com/20480999/29192038-72af5302-7de5-11e7-96c5-3024105ad0e7.png)
-Now, we only have to edit a few lines of code before we fire this thing off!
+Now, we only have to edit a few lines of code before we can launch the app.
 Put the name of your data file between the single quotes on line #26:
 ![](https://user-images.githubusercontent.com/20480999/29192437-0a713f6a-7de7-11e7-8742-c2b497ee3739.png)
 Next, make sure you are using the correct annotation file (line #27). We have prepared annotation files for Human, Mouse, Rat, and Fruit Fly models. Annot files for more organisms may be added per user request.

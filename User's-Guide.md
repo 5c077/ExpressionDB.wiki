@@ -39,6 +39,7 @@ Here are some example datasets for you to try.
 
 
 ## Sample 1: Mouse Microarray Data
+This sample data is collected from micro array analysis. It features a ``gene`` column of unique HGNC gene symbols and quantification expression values for 3 different tissue types (ADRG, AORT, BFAT), and 2 replicates each.     
 ``` 
 # [1] User-specified options -----------------------------------------------
 # ********************** CHANGE THESE LINES **********************
@@ -65,10 +66,10 @@ ont_var = 'GO'
 # Create lookup table for all the tissues in your samples
 # List of tissues; add tissue names here. Example shown to match with sample_data.csv
 # variable names of samples within your dataset
-sample_vars = c('tissueA', 'tissueB')
+sample_vars = c('ADRG', 'AORT', 'BFAT')
 
 # names you want displayed in the app. These must match the order of sample_vars.
-sample_names = c('tissueA', 'tissueB')
+sample_names = c('Adrenal Gland', 'Aorta', 'Brown Fat')
 # ********************** end of stuff you need to change **********************
 ```
 

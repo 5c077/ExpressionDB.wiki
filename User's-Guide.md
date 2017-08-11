@@ -75,6 +75,7 @@ sample_names = c('Adrenal Gland', 'Aorta', 'Brown Fat')
 ```
 
 ## Sample 2: Stomach & Salivary Glands (The Pavlovian Subset)
+![](https://user-images.githubusercontent.com/20480999/29229986-9f006196-7ea6-11e7-846d-c78b7aa94900.PNG)
 ```
 # [1] User-specified options -----------------------------------------------
 # ********************** CHANGE THESE LINES **********************

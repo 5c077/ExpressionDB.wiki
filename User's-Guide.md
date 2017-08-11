@@ -21,7 +21,8 @@ Change line #50 to contain the Names of your sample groups, just as you'd like t
 ![](https://user-images.githubusercontent.com/20480999/29193337-71327f9a-7dea-11e7-9194-58917cee2cc3.png)
 You're ready to launch your very own ExpressionDB. Click the green arrow pointing to "Run App" in the top right corner of the text editor window:
 ![](https://user-images.githubusercontent.com/20480999/29193678-f17fa866-7deb-11e7-93d0-1f7fdc203425.png)
-It may take a few moments to launch the app if this is your first time doing so. The good news is that ExpressionDB saves these data in a lightweight .rds file format for quick access during every instance thereafter. 
+Because ExpressionDB has been optimised to automatically calculate pair-wise ANOVAs between each tissue,  it may take a few moments to launch the app if this is your first time doing so. 
+The good news is that ExpressionDB saves these data in a lightweight .rds file format for quick access during every instance thereafter. 
 # Deploying Your ExpressionDB
 Because ExpressionDB is a ShinyApp, sharing it is simple. RStudio provides a number of different methods for deploying your app. The easiest (and most cost-effective) is through [shinyapps.io](http://www.shinyapps.io/). Because a number of wonderful [tutorials](https://www.youtube.com/watch?v=CqzHC-xu1S4&t=0s) and [documentations](https://shiny.rstudio.com/articles/shinyapps.html) already cover deploying a ShinyApp, we will not describe that here. However, advanced users are welcome to inquire about other methods not covered in this tutorial on our [Issues page](https://github.com/5c077/ExpressionDB/issues).  
 

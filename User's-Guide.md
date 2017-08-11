@@ -38,7 +38,7 @@ Here are some example datasets for you to try.
 * However.. this means if you want to change the input files, you need to delete ```expr_db.rds``` and ```go_terms.rds``` from the ```data``` folder.
 
 
-## Sample 1: Mouse Micro Array Data
+## Sample 1: Mouse Microarray Data
 ``` 
 # [1] User-specified options -----------------------------------------------
 # ********************** CHANGE THESE LINES **********************

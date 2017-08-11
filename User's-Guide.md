@@ -3,27 +3,27 @@
 In most cases, very little is required to make a data file compatable with ExpressionDB. The data frame needs a ``gene`` column (white) of official HGNC gene symbols. The rest of the columns should be the quantified expression values for each sample (orange). If your data has replicates for each sample type, you should distinguish the replicates with numbers at the end of their names, as shown in the orange columns above. 
 Once you've finished formatting your data, save it as a .csv file to the "data" folder that was included with the [ExpressionDB download](https://github.com/5c077/ExpressionDB). ![](https://user-images.githubusercontent.com/20480999/29191205-95644ef0-7de2-11e7-85d9-6d1bb5bc2e39.png)
 
-Now, lets open RStudio. 
+Open RStudio. 
 ![](https://user-images.githubusercontent.com/20480999/29191904-e8df6e00-7de4-11e7-9212-b8c6507e86a9.png)
 Once you've opened RStudio, press ``CTRL+SHIFT+H`` and navigate to the ExpressionDB-Master folder to set it as your working directory. 
 ![](https://user-images.githubusercontent.com/20480999/29191562-c9316410-7de3-11e7-8f92-cae81f82e604.png)
-Next, press ``CTRL+O`` to open the ``global.R`` file included with the ExpressionDB download.
+Press ``CTRL+O`` to open the ``global.R`` file included with the ExpressionDB download.
 ![](https://user-images.githubusercontent.com/20480999/29191763-5e715832-7de4-11e7-8e74-aa7fd78977e4.png)
 ![](https://user-images.githubusercontent.com/20480999/29192038-72af5302-7de5-11e7-96c5-3024105ad0e7.png)
-Now, we only have to edit a few lines of code before we can launch the app.
+We only have to edit a few lines of code before we can launch the app.
 Put the name of your data file between the single quotes on line #26:
 ![](https://user-images.githubusercontent.com/20480999/29192437-0a713f6a-7de7-11e7-8742-c2b497ee3739.png)
 Next, make sure you are using the correct annotation file (line #27). We have prepared annotation files for Human, Mouse, Rat, and Fruit Fly models. Annot files for more organisms may be added per user request.
 ![](https://user-images.githubusercontent.com/20480999/29192823-803d1e0c-7de8-11e7-96d5-959302122b07.png) 
-Next, write-in the names of your quantification columns on line #47 just as they appear in your data frame (sans the numbers):
+Write-in the names of your quantification columns on line #47 just as they appear in your data frame (sans the numbers):
 ![](https://user-images.githubusercontent.com/20480999/29193250-0462dbd0-7dea-11e7-96f5-57f5a06778fc.png)
-Next, change line #50 to contain the Names of your sample groups, just as you'd like them to appear in the app:
+Change line #50 to contain the Names of your sample groups, just as you'd like them to appear in the app:
 ![](https://user-images.githubusercontent.com/20480999/29193337-71327f9a-7dea-11e7-9194-58917cee2cc3.png)
-Now, you're ready to launch your very own ExpressionDB! Click the green arrow pointing to "Run App" in the top right corner of the text editor window:
+You're ready to launch your very own ExpressionDB. Click the green arrow pointing to "Run App" in the top right corner of the text editor window:
 ![](https://user-images.githubusercontent.com/20480999/29193678-f17fa866-7deb-11e7-93d0-1f7fdc203425.png)
 It may take a few moments to launch the app if this is your first time doing so. The good news is that ExpressionDB saves these data in a lightweight .rds file format for quick access during every instance thereafter. 
 # Deploying Your Fancy New App
-Because ExpressionDB is a ShinyApp, sharing it is simple. RStudio provides a number of different methods for deploying your app. The easiest (and cheapest) is through [shinyapps.io](http://www.shinyapps.io/). Because a number of wonderful [tutorials](https://www.youtube.com/watch?v=CqzHC-xu1S4&t=0s) and [documentations](https://shiny.rstudio.com/articles/shinyapps.html) already cover deploying a ShinyApp, we won't describe that here. However, advanced users are welcome to inquire about other methods not covered in this tutorial on our [Issues page](https://github.com/5c077/ExpressionDB/issues).  
+Because ExpressionDB is a ShinyApp, sharing it is simple. RStudio provides a number of different methods for deploying your app. The easiest (and most cost-effective) is through [shinyapps.io](http://www.shinyapps.io/). Because a number of wonderful [tutorials](https://www.youtube.com/watch?v=CqzHC-xu1S4&t=0s) and [documentations](https://shiny.rstudio.com/articles/shinyapps.html) already cover deploying a ShinyApp, we will not describe that here. However, advanced users are welcome to inquire about other methods not covered in this tutorial on our [Issues page](https://github.com/5c077/ExpressionDB/issues).  
 
 
 

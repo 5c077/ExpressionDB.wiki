@@ -44,7 +44,7 @@ Here are some example datasets for you to try.
 # ********************** CHANGE THESE LINES **********************
 # specify the path to your custom .csv data frame. 'sample_data.csv' 
 # is an example data frame with sample data and all of the required fields.
-data_file = 'sample_data.csv'
+data_file = 'sample_data1_microarray_mouse'
 go_file = 'annot_expdb_mouseV3.5.csv'
 data_dir = 'data/' # location where the data are stored
 

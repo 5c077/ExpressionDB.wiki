@@ -6,5 +6,5 @@ ExpressionDB is an open source, [Shiny](https://www.shinyapps.io/)-based applica
 
 This wiki covers how to adapt the sample app with custom data.  It includes:
 * [Background about the project](https://github.com/5c077/ExpressionDB/wiki/About)
-* [User requirements](https://github.com/5c077/ExpressionDB/wiki/What-You'll-need)
+* [Getting started](https://github.com/5c077/ExpressionDB/wiki/What-You'll-need)
 * [User guide](https://github.com/5c077/ExpressionDB/wiki/User's-Guide)

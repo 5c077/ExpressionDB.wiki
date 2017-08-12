@@ -74,7 +74,7 @@ sample_names = c('Adrenal Gland', 'Aorta', 'Brown Fat')
 # ********************** end of stuff you need to change **********************
 ```
 
-## Sample 2: Stomach & Salivary Glands (The Pavlovian Subset)
+## Sample 2: GTEx data (The Pavlovian Subset)
 ![](https://user-images.githubusercontent.com/20480999/29229986-9f006196-7ea6-11e7-846d-c78b7aa94900.PNG)
 ```
 # [1] User-specified options -----------------------------------------------

@@ -1,3 +1,8 @@
+# Contents
+1. [Formatting Input Data](https://github.com/5c077/ExpressionDB/wiki/User's-Guide#formatting-input-data)
+2. [Deploying Your ExpressionDB](https://github.com/5c077/ExpressionDB/wiki/User's-Guide#deploying-your-expressiondb)
+3. [Using ExpressionDB](https://github.com/5c077/ExpressionDB/wiki/User's-Guide#using-expressiondb)
+
 # Formatting Input Data
 ![](https://user-images.githubusercontent.com/20480999/29190254-04952b0e-7ddf-11e7-8cff-1fcfe99337ee.png)
 In most cases, very little is required to make a data file compatable with ExpressionDB. The data frame needs a ``gene`` column (white) of official HGNC gene symbols. The rest of the columns should be the quantified expression values for each sample (orange). If your data has replicates for each sample type, you should distinguish the replicates with numbers at the end of their names, as shown in the orange columns above. 
@@ -23,6 +28,7 @@ You're ready to launch your very own ExpressionDB. Click the green arrow pointin
 ![](https://user-images.githubusercontent.com/20480999/29193678-f17fa866-7deb-11e7-93d0-1f7fdc203425.png)
 Because ExpressionDB has been optimised to automatically calculate pair-wise ANOVAs between each tissue,  it may take a few moments to launch the app if this is your first time doing so. 
 This will pay off later, since ExpressionDB saves these data in a lightweight .rds file format for quick access during every instance thereafter. 
+
 # Deploying Your ExpressionDB
 Because ExpressionDB is a ShinyApp, sharing it is simple. RStudio provides a number of different methods for deploying your app. The easiest is through [shinyapps.io](http://www.shinyapps.io/). 
 There are a number of [tutorials](https://shiny.rstudio.com/articles/shinyapps.html) and [documentations](https://support.rstudio.com/hc/en-us/articles/221319028-How-do-I-deploy-Shiny-applications-to-Shiny-Server-) that already cover deploying a ShinyApp. ExpressionDB may also be deployed to external servers, like [AWS](https://www.r-bloggers.com/installing-rstudio-shiny-server-on-aws/).

@@ -40,7 +40,7 @@ Here are some example data sets for you to try.
 
 ## Sample 1: Mouse Microarray Data
 ![](https://user-images.githubusercontent.com/20480999/29229863-1c1443e2-7ea6-11e7-9f2b-c988bc8e49c7.PNG)
-This sample data is collected from micro array analysis. It features a ``gene`` column of unique HGNC gene symbols and quantification expression values for 3 different tissue types (ADRG, AORT, BFAT), and 2 replicates each.     
+This sample data is collected from micro array analysis. It features a ``gene`` column of unique HGNC gene symbols and quantification expression values for 3 different tissue types ADRG, AORT, BFAT, and 2 replicates each.     
 ``` 
 # [1] User-specified options -----------------------------------------------
 # ********************** CHANGE THESE LINES **********************

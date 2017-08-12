@@ -26,7 +26,7 @@ This will pay off later, since ExpressionDB saves these data in a lightweight .r
 # Deploying Your ExpressionDB
 Because ExpressionDB is a ShinyApp, sharing it is simple. RStudio provides a number of different methods for deploying your app. The easiest is through [shinyapps.io](http://www.shinyapps.io/). 
 There are a number of [tutorials](https://shiny.rstudio.com/articles/shinyapps.html) and [documentations](https://support.rstudio.com/hc/en-us/articles/221319028-How-do-I-deploy-Shiny-applications-to-Shiny-Server-) that already cover deploying a ShinyApp. ExpressionDB may also be deployed to external servers, like [AWS](https://www.r-bloggers.com/installing-rstudio-shiny-server-on-aws/). 
-Advanced users should see [further documentation](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html) on AWS services.
+**Advanced users** should see [further documentation](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html) on AWS services.
 
 # Using ExpressionDB
 The best way to sample ExpressionDB is by customizing the app with different curated data sources.  

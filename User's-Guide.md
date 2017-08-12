@@ -2,7 +2,7 @@
 1. [Formatting Input Data](https://github.com/5c077/ExpressionDB/wiki/User's-Guide#formatting-input-data)
 2. [Deploying Your ExpressionDB](https://github.com/5c077/ExpressionDB/wiki/User's-Guide#deploying-your-expressiondb)
 3. [Using ExpressionDB](https://github.com/5c077/ExpressionDB/wiki/User's-Guide#using-expressiondb)
-4. [Known Issues]()
+4. [Known Issues](https://github.com/5c077/ExpressionDB/wiki/User's-Guide#known-issues)
 
 # Formatting Input Data
 ![](https://user-images.githubusercontent.com/20480999/29190254-04952b0e-7ddf-11e7-8cff-1fcfe99337ee.png)
@@ -27,8 +27,13 @@ Change line #50 to contain the Names of your sample groups, just as you'd like t
 ![](https://user-images.githubusercontent.com/20480999/29193337-71327f9a-7dea-11e7-9194-58917cee2cc3.png)
 You're ready to launch your very own ExpressionDB. Click the green arrow pointing to "Run App" in the top right corner of the text editor window:
 ![](https://user-images.githubusercontent.com/20480999/29193678-f17fa866-7deb-11e7-93d0-1f7fdc203425.png)
-Because ExpressionDB has been optimised to automatically calculate pair-wise ANOVAs between each tissue,  it may take a few moments to launch the app if this is your first time doing so. 
+Because ExpressionDB has been optimized to automatically calculate pair-wise ANOVAs between each tissue,  it may take a few moments to launch the app if this is your first time doing so. 
 This will pay off later, since ExpressionDB saves these data in a lightweight .rds file format for quick access during every instance thereafter. 
+
+## Things to remember:
+* **This is important!** If you've launched ExpressionDB before, there will be two files generated within the `data/` folder in your app: `expr_db.rds` and `go_terms.rds`. If you want to change the data source files, you need to delete (or rename) these two files before re-running your app.
+* These two files are intended to speed up performance when you're running the same dataset over and over. The preparation of the data -- especially the calculation of ANOVA values -- is time consuming when your dataset gets large (~ > 5,000 individual genes). By storing the data as a lookup table, it saves this calculation time.
+* If you don't want to delete the .rds data files, just rename them; you can always re-use them by changing their names back to `expr_db.rds` and `go_terms.rds`.
 
 # Deploying Your ExpressionDB
 Because ExpressionDB is a ShinyApp, sharing it is simple. RStudio provides a number of different methods for deploying your app. The easiest is through [shinyapps.io](http://www.shinyapps.io/). 
@@ -156,5 +161,5 @@ sample_names = c('total aorta', 'atria', 'left ventricle', 'right ventricle')
 # ********************** end of stuff you need to change **********************
 ```
 
-## Known Issues
+# Known Issues
 * **Heatmap export as .png does not work within RStudio:** If your ExpressionDB app is being "Run in Window" within RStudio, the heatmap export to a .png file will not work. This is due to an underlying [issue in the plotly R package](https://github.com/talgalili/heatmaply/issues/16). However, export works fine within Chrome; click the `Open in Browser` button to launch the App in Chrome, or click `Run External` when launching app within RStudio.

@@ -12,11 +12,16 @@
 4. The easiest way to launch ExpressionDB is through RStudio. Open RStudio and navigate to the folder containing 
 your copy of ExpressionDB.
 
+![find files](https://github.com/5c077/ExpressionDB/blob/images/files.png)
+
 5. Open global.R
+![find files](https://github.com/5c077/ExpressionDB/blob/images/globalR.png)
 
 6. Click **`Run App`** green arrow from the top right side of the file window in RStudio. 
+![find files](https://github.com/5c077/ExpressionDB/blob/images/runApp.png)
 
 If you have not installed the [Shiny R package](https://cran.r-project.org/web/packages/shiny/index.html) before, RStudio will ask you if you want to install it. Click yes.
+![find files](https://github.com/5c077/ExpressionDB/blob/images/shiny.png)
 
 Then two things will happen. First, all the necessary dependencies for ExpressionDB will install and load. This will take some time, but you only have to do this on the first instance. Second, a sample dataset will load, and statistics for the gene expression will be calculated. 
 

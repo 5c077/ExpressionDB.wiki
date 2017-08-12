@@ -2,6 +2,7 @@
 1. [Formatting Input Data](https://github.com/5c077/ExpressionDB/wiki/User's-Guide#formatting-input-data)
 2. [Deploying Your ExpressionDB](https://github.com/5c077/ExpressionDB/wiki/User's-Guide#deploying-your-expressiondb)
 3. [Using ExpressionDB](https://github.com/5c077/ExpressionDB/wiki/User's-Guide#using-expressiondb)
+4. [Known Issues]()
 
 # Formatting Input Data
 ![](https://user-images.githubusercontent.com/20480999/29190254-04952b0e-7ddf-11e7-8cff-1fcfe99337ee.png)
@@ -154,3 +155,6 @@ sample_vars = c('AOR', 'ATR', 'LV', 'RV')
 sample_names = c('total aorta', 'atria', 'left ventricle', 'right ventricle')
 # ********************** end of stuff you need to change **********************
 ```
+
+## Known Issues
+* **Heatmap export as .png does not work within RStudio:** If your ExpressionDB app is being "Run in Window" within RStudio, the heatmap export to a .png file will not work. This is due to an underlying [issue in the plotly R package](https://github.com/talgalili/heatmaply/issues/16). However, export works fine within Chrome; click the `Open in Browser` button to launch the App in Chrome, or click `Run External` when launching app within RStudio.

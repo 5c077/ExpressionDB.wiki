@@ -1,6 +1,7 @@
 ## Installing R & RStudio
 1. The latest version of R can be downloaded and installed from the [ Comprehensive R Archive Network (CRAN)](https://cran.r-project.org/).
 ![R download](https://user-images.githubusercontent.com/20480999/29188725-addc4a18-7dd9-11e7-8e81-08ef27f3845d.png)
+
 2. ExpressionDB was built using ShinyApps, an extension of RStudio. A free, open-source copy of RStudio can be downloaded [here](https://www.rstudio.com/products/rstudio/). 
 ![RStudio download](https://user-images.githubusercontent.com/20480999/29189006-9c95c7c4-7dda-11e7-8cea-210f56eb4ff2.png)
 
@@ -28,3 +29,16 @@ Then two things will happen. First, all the necessary dependencies for Expressio
 
 ## Customizing ExpressionDB with your own data
 See our [User's Guide](https://github.com/5c077/ExpressionDB/wiki/User's-Guide) to see some examples of how you can use this code to build your own RNA-seq expression database.
+
+### Required dependencies:
+* data.table version 1.10.4
+* dplyr version 0.7.2
+* DT version 0.2
+* dtplyr version 0.0.2
+* ggplot2 version 2.2.1
+* heatmaply version 0.10.1
+* RColorBrewer version 1.1-2
+* shiny version 1.0.3
+* shinydashboard version 0.6.1
+* stringr version 1.2.0
+* tidyr version 0.6.3

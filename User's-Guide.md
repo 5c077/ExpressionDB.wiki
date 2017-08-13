@@ -61,7 +61,7 @@ This sample data is collected from micro array analysis. It features a ``gene`` 
 # specify the path to your custom .csv data frame. 'sample_data.csv' 
 # is an example data frame with sample data and all of the required fields.
 data_file = 'sample_data1_microarray_mouse.csv'
-go_file = 'annot_expdb_mouseV3.5.csv'
+go_file = 'annot_expdb_mouseV4.csv'
 data_dir = 'data/' # location where the data are stored
 
 # column name w/i `data_file` to ID unique observations (typically a gene name/id, or transcript name/id)
@@ -96,7 +96,7 @@ sample_names = c('Adrenal Gland', 'Aorta', 'Brown Fat')
 # specify the path to your custom .csv data frame. 'sample_data.csv' 
 # is an example data frame with sample data and all of the required fields.
 data_file = 'data/sample_data2_getx.csv'
-go_file = 'annot_expdb_humanV3.5.csv'
+go_file = 'annot_expdb_humanV4.csv'
 data_dir = 'data/' # location where the data are stored
 
 # column name w/i `data_file` to ID unique observations (typically a gene name/id, or transcript name/id)
@@ -134,7 +134,7 @@ Here is what the ```global.r``` file should look like for this data set:
 # specify the path to your custom .csv data frame. 'sample_data.csv' 
 # is an example data frame with sample data and all of the required fields.
 data_file = 'sample_data3_muscledb.csv'
-go_file = 'annot_expdb_mouseV3.5.csv'
+go_file = 'annot_expdb_mouseV4.csv'
 data_dir = 'data/' # location where the data are stored
 
 # column name w/i `data_file` to ID unique observations (typically a gene name/id, or transcript name/id)

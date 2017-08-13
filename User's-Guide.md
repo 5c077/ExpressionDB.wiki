@@ -42,7 +42,7 @@ There are a number of [tutorials](https://shiny.rstudio.com/articles/shinyapps.h
 **Advanced users** should see [further documentation](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html) on AWS services.
 
 # Using ExpressionDB
-The best way to sample ExpressionDB is by customizing the app with different curated data sources.  
+By default, the ``global.r`` file is set up to run a small subset of data downloaded from GTEx. However, the best way to sample ExpressionDB is by customizing the app with different curated data sources. 
 Here are some example data sets for you to try.
 
 * For all of these examples, open ```global.R``` and change lines 26-50 to contain the following code.

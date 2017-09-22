@@ -1,6 +1,7 @@
 ![](https://user-images.githubusercontent.com/20480999/29140617-bcccb8ce-7d10-11e7-8990-504072c546c3.png)
 ExpressionDB is our answer to some of the challenges in next generation sequencing data analysis, visualisation, and distribution. ExpressionDB, written in R, is more than just a flexible database template for sharing RNA-seq data — it is a cutting edge tool for visualising data.
 
+# Disclaimer
 Although we have tested this platform using RNA-seq alignments from RUM and performed statistics using one-way ANOVAs of transcript-level FPKM expression, any user-supplied expression levels and corresponding statistical analyses are supported by this platform. We emphasize that these normalization methods and statistical analyses are not optimally powerful for all experimental designs. ANOVAs of FPKM-normalized data were chosen as the default because they are conceptually intuitive and maximize parallels with microarray experiments. We therefore encourage all users to thoroughly explore best practices for the analysis of their experiments before uploading their data to a public site. Related to this point, we encourage all users to seek out appropriate guidance either from the literature or from biostatisticians regarding the state-of-the-art for RNA-seq alignment, normalization, batch effect adjustments, etc., since the default parameters chosen here are intended to be illustrative, rather than bias users towards specific analytical approaches. 
 
 Creative Commons License: Hughes, Lewis, and Hughes, 2017

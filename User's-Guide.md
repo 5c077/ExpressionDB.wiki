@@ -170,3 +170,5 @@ The creation of custom gene ontology data frames should be a natural process for
 * **If your data are coming straight from Affymetrix**, be sure that there are no extra spaces at the end of the gene names in the 'gene' column. Otherwise your data will not align properly to the annotation file. You can correct this in excel by highlighting the 'gene' column in your input data file, and using "Find & Replace" remove the spaces in all character stings therein.  
 
 * **If your data set is particularly large**, a shinyapps.io instance may not have sufficient memory to support all functions of ExpressionDB. For improved performance, we recommend a paid server through a web-client such as [AWS](https://www.r-bloggers.com/installing-rstudio-shiny-server-on-aws/). 
+
+* **If ExpressionDB has updated any of the required packages for you**, be sure to restart your RStudio session before attempting to load your data.

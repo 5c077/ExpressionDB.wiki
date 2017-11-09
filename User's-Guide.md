@@ -179,5 +179,5 @@ For example:
 ```
 dplyr::group_by(x)   #Grouping by some variable 'x' 
 data = data %>% ungroup()  #Remove grouped format 
-saveRDS(data, 'file.rds')  #Save data to remain ungrouped for improved data filtering
+saveRDS(data, 'file.rds')  #Save data to remain ungrouped for improved filtering
 ```

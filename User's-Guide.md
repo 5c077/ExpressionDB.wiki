@@ -177,6 +177,6 @@ The creation of custom gene ontology data frames should be a natural process for
 
 For example: 
 
-`dplyr::group_by()
-data = data %>% ungroup()
-saveRDS(data, 'file.rds')`
+`dplyr::group_by()`
+`data = data %>% ungroup()`
+`saveRDS(data, 'file.rds')`

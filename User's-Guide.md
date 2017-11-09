@@ -172,3 +172,9 @@ The creation of custom gene ontology data frames should be a natural process for
 * **If your data set is particularly large**, a shinyapps.io instance may not have sufficient memory to support all functions of ExpressionDB. For improved performance, we recommend a paid server through a web-client such as [AWS](https://www.r-bloggers.com/installing-rstudio-shiny-server-on-aws/). 
 
 * **If ExpressionDB has updated any of the required packages for you**, be sure to restart your RStudio session before attempting to load your data.
+
+* **If you have grouped your data by a specific variable or criteria**, be sure to ungroup the data before attempting to load it into your ExpressionDB. 
+For example: 
+`dplyr::group_by()
+data = data %>% ungroup()
+saveRDS(data, 'file.rds')`

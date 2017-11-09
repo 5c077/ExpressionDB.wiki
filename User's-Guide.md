@@ -176,7 +176,8 @@ The creation of custom gene ontology data frames should be a natural process for
 * **If you have grouped your data by a specific variable or criteria**, be sure to ungroup the data before attempting to load it into your ExpressionDB. 
 
 For example: 
-
-`dplyr::group_by()`
-`data = data %>% ungroup()`
-`saveRDS(data, 'file.rds')`
+```
+dplyr::group_by()
+data = data %>% ungroup()
+saveRDS(data, 'file.rds')
+```
